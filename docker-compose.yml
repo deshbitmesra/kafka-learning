@@ -8,4 +8,8 @@ services:
       - "9092:9092"
 
     volumes:
-      - ./kafka-data/broker1:/var/lib/kafka/data
+      - ./kafka-data/broker-1:/var/lib/kafka/data
+      - ./configs/broker:/mnt/shared/config
+      - ./scripts/linux:/mnt/shared/scripts
+
+    command: [ "/bin/sh", "/mnt/shared/scripts/start-kafka.sh" ]
