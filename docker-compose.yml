@@ -3,3 +3,13 @@ services:
     image: apache/kafka:4.1.0
     container_name: kafka
     hostname: kafka
+
+    ports:
+      - "9092:9092"
+
+    volumes:
+      - ./kafka-data/broker-1:/var/lib/kafka/data
+      - ./configs/broker:/mnt/shared/config
+      - ./scripts/linux:/mnt/shared/scripts
+
+    command: [ "/bin/sh", "/mnt/shared/scripts/start-kafka.sh" ]
