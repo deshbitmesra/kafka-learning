@@ -1,0 +1,42 @@
+# Kafka generated data
+kafka-data/
+
+# Kafka generated files
+*.checkpoint
+*.checkpoint.*
+*.log
+.lock
+meta.properties
+
+# Local broker directories
+broker1/
+broker-1/
+broker-2/
+broker-3/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# VS Code
+.vscode/
+
+# IntelliJ
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Java build files
+target/
+build/
+.gradle/
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+*~
